@@ -172,7 +172,8 @@ async function main() {
   md += `<p align="center">\n  <img src="assets/kaggle-banner-1900x400.png" alt="Awesome App Store Screenshots & 2026 Dataset Banner" width="100%" />\n</p>\n\n`
   md += `[![Apps](https://img.shields.io/badge/Apps_Showcased-${totalApps}-0ea5e9)](#26-major-us-ios-app-redesign-studies) `
   md += `[![Screenshots](https://img.shields.io/badge/Screens_Included-${totalScreens}-10b981)](#26-major-us-ios-app-redesign-studies) `
-  md += `[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Live_Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026) `
+  md += `[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-10.0_Usability-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026) `
+  md += `[![DOI](https://img.shields.io/badge/DOI-10.34740%2Fkaggle%2Fdsv%2F24201827-blue)](https://doi.org/10.34740/kaggle/dsv/24201827) `
   md += `[![Dataset](https://img.shields.io/badge/Dataset-26_Apps_%7C_192_Assets-6366f1)](#2026-us-app-store-screenshot-dataset-kaggle-ready) `
   md += `[![Metadata License](https://img.shields.io/badge/Data_License-CC0_1.0-lightgrey)](LICENSE) `
   md += `[![Code License](https://img.shields.io/badge/Code_License-MIT-lightgrey)](LICENSE)\n\n`
@@ -205,7 +206,7 @@ async function main() {
   md += `| Average App Store title length | **${summary.average_title_char_length} / 30 characters** | Official US App Store titles via \`itunes.apple.com/lookup\` |\n\n`
 
   md += `### Dataset Files & Reproducibility\n`
-  md += `- **Kaggle Dataset (Live):** [kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026)\n`
+  md += `- **Kaggle Dataset (10.0 Usability):** [kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026) · **DataCite DOI:** [10.34740/kaggle/dsv/24201827](https://doi.org/10.34740/kaggle/dsv/24201827)\n`
   md += `- [\`data/apps.csv\`](data/apps.csv) — App-level table (26 rows × 27 columns: official genre, rating, rating count, release dates, title length, screenshot count, PNG/JPEG counts, format consistency, display-size filename flags)\n`
   md += `- [\`data/screenshots.csv\`](data/screenshots.csv) — Slot-level table (192 rows × 11 columns: slot 1–8 order, uploader source filename, extension, display-size hint, \`no_alpha\` flag, Apple CDN URL)\n`
   md += `- [\`data/summary.json\`](data/summary.json) — Precomputed aggregate statistics\n`
