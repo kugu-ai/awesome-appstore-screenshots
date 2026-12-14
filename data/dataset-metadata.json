@@ -31,7 +31,7 @@
           },
           {
             "name": "app_id",
-            "type": "integer",
+            "type": "number",
             "description": "Official numeric Apple App Store track ID."
           },
           {
@@ -46,7 +46,7 @@
           },
           {
             "name": "title_char_length",
-            "type": "integer",
+            "type": "number",
             "description": "Character count of app_store_title (Apple enforces a 30-character maximum)."
           },
           {
@@ -86,7 +86,7 @@
           },
           {
             "name": "user_rating_count",
-            "type": "integer",
+            "type": "number",
             "description": "Total number of US App Store user ratings at snapshot date."
           },
           {
@@ -111,17 +111,17 @@
           },
           {
             "name": "screenshot_count",
-            "type": "integer",
+            "type": "number",
             "description": "Total number of iPhone screenshots published in the archived US listing."
           },
           {
             "name": "png_count",
-            "type": "integer",
+            "type": "number",
             "description": "Number of iPhone screenshots originally uploaded as PNG files."
           },
           {
             "name": "jpg_count",
-            "type": "integer",
+            "type": "number",
             "description": "Number of iPhone screenshots originally uploaded as JPEG/JPG files."
           },
           {
@@ -174,7 +174,7 @@
           },
           {
             "name": "app_id",
-            "type": "integer",
+            "type": "number",
             "description": "Official numeric Apple App Store track ID."
           },
           {
@@ -189,7 +189,7 @@
           },
           {
             "name": "slot_index",
-            "type": "integer",
+            "type": "number",
             "description": "1-based display order of the screenshot on the App Store product page."
           },
           {
