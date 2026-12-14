@@ -78,17 +78,17 @@ const NOTES = {
 
 const ORIGINALS = [
   {
-    slug: 'pete-ai',
-    name: 'Pete AI — Pet Video Maker',
-    category: 'Photo & Video · AI Video',
-    note: 'Original 6-screen App Store campaign showing talking pet videos, viral templates, and director camera controls.',
-    url: 'https://kugu.ai/#demo'
-  },
-  {
     slug: 'speechgen',
     name: 'SpeechGen — AI Voice & TTS',
     category: 'Productivity · Audio',
     note: 'Original 6-screen campaign pairing clean voice-studio UI with crisp typographic hierarchy and workflow clarity.',
+    url: 'https://kugu.ai/#demo'
+  },
+  {
+    slug: 'pete-ai',
+    name: 'Pete AI — Pet Video Maker',
+    category: 'Photo & Video · AI Video',
+    note: 'Original 6-screen App Store campaign showing talking pet videos, viral templates, and director camera controls.',
     url: 'https://kugu.ai/#demo'
   },
   {

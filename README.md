@@ -74,19 +74,19 @@ The [`data/`](data/) directory contains a clean, **CC0 1.0 factual metadata data
 
 Full original App Store screenshot sets authored by the Kugu team (licensed CC BY 4.0):
 
-### Pete AI — Pet Video Maker
-**Photo & Video · AI Video** · 6 screens · [Live preview ↗](https://kugu.ai/#demo)
-
-Original 6-screen App Store campaign showing talking pet videos, viral templates, and director camera controls.
-
-<p align="left"><a href="screenshots/original/pete-ai/01.webp"><img src="screenshots/original/pete-ai/01.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 1" /></a> <a href="screenshots/original/pete-ai/02.webp"><img src="screenshots/original/pete-ai/02.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 2" /></a> <a href="screenshots/original/pete-ai/03.webp"><img src="screenshots/original/pete-ai/03.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 3" /></a> <a href="screenshots/original/pete-ai/04.webp"><img src="screenshots/original/pete-ai/04.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 4" /></a> <a href="screenshots/original/pete-ai/05.webp"><img src="screenshots/original/pete-ai/05.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 5" /></a> <a href="screenshots/original/pete-ai/06.webp"><img src="screenshots/original/pete-ai/06.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 6" /></a></p>
-
 ### SpeechGen — AI Voice & TTS
 **Productivity · Audio** · 6 screens · [Live preview ↗](https://kugu.ai/#demo)
 
 Original 6-screen campaign pairing clean voice-studio UI with crisp typographic hierarchy and workflow clarity.
 
 <p align="left"><a href="screenshots/original/speechgen/01.webp"><img src="screenshots/original/speechgen/01.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 1" /></a> <a href="screenshots/original/speechgen/02.webp"><img src="screenshots/original/speechgen/02.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 2" /></a> <a href="screenshots/original/speechgen/03.webp"><img src="screenshots/original/speechgen/03.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 3" /></a> <a href="screenshots/original/speechgen/04.webp"><img src="screenshots/original/speechgen/04.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 4" /></a> <a href="screenshots/original/speechgen/05.webp"><img src="screenshots/original/speechgen/05.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 5" /></a> <a href="screenshots/original/speechgen/06.webp"><img src="screenshots/original/speechgen/06.webp" width="132" alt="SpeechGen — AI Voice & TTS screenshot 6" /></a></p>
+
+### Pete AI — Pet Video Maker
+**Photo & Video · AI Video** · 6 screens · [Live preview ↗](https://kugu.ai/#demo)
+
+Original 6-screen App Store campaign showing talking pet videos, viral templates, and director camera controls.
+
+<p align="left"><a href="screenshots/original/pete-ai/01.webp"><img src="screenshots/original/pete-ai/01.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 1" /></a> <a href="screenshots/original/pete-ai/02.webp"><img src="screenshots/original/pete-ai/02.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 2" /></a> <a href="screenshots/original/pete-ai/03.webp"><img src="screenshots/original/pete-ai/03.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 3" /></a> <a href="screenshots/original/pete-ai/04.webp"><img src="screenshots/original/pete-ai/04.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 4" /></a> <a href="screenshots/original/pete-ai/05.webp"><img src="screenshots/original/pete-ai/05.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 5" /></a> <a href="screenshots/original/pete-ai/06.webp"><img src="screenshots/original/pete-ai/06.webp" width="132" alt="Pete AI — Pet Video Maker screenshot 6" /></a></p>
 
 ### Ridge — Outdoor & Trail Companion
 **Navigation · Outdoors** · 3 screens · [Live preview ↗](https://kugu.ai/#demo)
