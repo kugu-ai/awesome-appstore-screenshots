@@ -1,0 +1,62 @@
+name: Sync Dataset to Kaggle
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Kaggle action (version for existing dataset, create for first publish)'
+        required: true
+        default: 'version'
+        type: choice
+        options:
+          - version
+          - create
+      message:
+        description: 'Version release note'
+        required: false
+        default: 'Update 26-app Apple App Store screenshot specs dataset'
+        type: string
+
+jobs:
+  sync-kaggle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Rebuild dataset from official iTunes Lookup API
+        run: node scripts/build_dataset.mjs
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Kaggle CLI
+        run: pip install --upgrade kaggle
+
+      - name: Configure Kaggle credentials
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "Error: Set KAGGLE_USERNAME and KAGGLE_KEY in repository secrets first."
+            exit 1
+          fi
+          mkdir -p ~/.kaggle
+          printf '{"username":"%s","key":"%s"}\n' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json
+          chmod 600 ~/.kaggle/kaggle.json
+
+      - name: Publish to Kaggle
+        run: |
+          if [ "${{ inputs.mode }}" = "create" ]; then
+            kaggle datasets create -p ./data --dir-mode zip
+          else
+            kaggle datasets version -p ./data -m "${{ inputs.message }}" --dir-mode zip
+          fi

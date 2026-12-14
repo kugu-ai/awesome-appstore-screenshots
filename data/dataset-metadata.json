@@ -1,0 +1,81 @@
+{
+  "title": "Apple App Store Top Apps: Screenshot Specs & ASO Metadata (2026)",
+  "id": "musakurel/apple-app-store-screenshots-specs-2026",
+  "subtitle": "26 major US iOS apps and 192 App Store screenshot assets: counts, PNG vs JPEG source formats, display-size filename conventions, and iTunes API metadata",
+  "description": "A clean, reproducible descriptive dataset auditing 26 major US Apple App Store iOS apps and 192 iPhone screenshot assets (snapshot: December 2026).\n\n### Context\nApp Store Optimization (ASO) guides routinely recycle anecdotal advice about screenshot counts, PNG vs JPEG uploads, and Apple's 6.9-inch (1320 x 2868) display transition. This dataset provides verifiable, slot-level source metadata parsed strictly from Apple CDN source filenames combined with official Apple iTunes Lookup API records.\n\n### Content\n- **apps.csv** (26 rows, 27 columns): One row per US App Store app with official iTunes Lookup metadata (category, rating, rating count, release date, title length) and aggregated screenshot structure (count, PNG/JPEG counts, format consistency, and display-size filename hints).\n- **screenshots.csv** (192 rows, 11 columns): Slot-level breakdown (slots 1-8) for every iPhone screenshot asset, including the exact uploader source filename before Apple's delivery suffix, parsed file extension, display-size naming hint (`6.9-inch`, `6.7-inch`, `6.5-inch`, `6.3-inch`, or `none`), `no_alpha` filename flags, and Apple CDN URL.\n- **summary.json**: Precomputed aggregate statistics for reproducible verification.\n\n### Key Findings (v1.0 — 26 Apps, 192 Assets)\n- **Screenshot count:** Mean 7.38, median 8 (range 5-8). 69.2% of listings (18/26) publish 8 iPhone screenshots.\n- **Upload format split:** Nearly even — 98 PNGs (51.0%) vs 94 JPEGs (49.0%). 10 apps are PNG-only, 11 are JPEG-only, and 5 mix PNG and JPEG across slots.\n- **Display-size naming habits:** Parsed strictly on uploader filenames (excluding Apple's delivery suffix), 3 apps tag 6.9-inch/1320px, 3 tag 6.7-inch/1290px, 5 still carry 6.5-inch/1284px labels, 1 tags 6.3-inch/1206px, and 14 use neutral filenames.\n- **Title length:** Mean App Store title length is 23.9 characters (against Apple's 30-character limit).\n\n### Methodology & Licensing\n- Contains **factual metadata only** (no redistributed third-party copyrighted screenshot binaries or full marketing descriptions).\n- Metadata sourced from archived US App Store listings and Apple's official public iTunes Lookup API (`itunes.apple.com/lookup`).\n- Factual metadata released under **CC0 1.0 Public Domain**. Companion open-source repository & visual redesign gallery: https://github.com/kugu-ai/awesome-appstore-screenshots · Study write-up: https://kugu.ai/studies/screenshot-count-analysis/\n\n### Limitations\nThis v1.0 release is a 26-app convenience sample curated for mobile design and ASO research—not a random sample of the full App Store. It documents real listing structure and format conventions and does not measure conversion lift. Future versions will scale across top charts in all 24 US App Store categories.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "mobile",
+    "ios",
+    "app store",
+    "marketing",
+    "exploratory data analysis",
+    "design"
+  ],
+  "collaborators": [],
+  "resources": [
+    {
+      "path": "apps.csv",
+      "description": "App-level table (26 US iOS App Store apps) combining official iTunes Lookup metadata with aggregated screenshot counts, PNG vs JPEG format ratios, and uploader display-size filename conventions.",
+      "schema": {
+        "fields": [
+          { "name": "app_slug", "type": "string", "description": "Short lowercase identifier used to join apps.csv with screenshots.csv." },
+          { "name": "app_id", "type": "integer", "description": "Official numeric Apple App Store track ID." },
+          { "name": "app_name", "type": "string", "description": "Short common brand name of the iOS app." },
+          { "name": "app_store_title", "type": "string", "description": "Full US App Store title as returned by the iTunes Lookup API." },
+          { "name": "title_char_length", "type": "integer", "description": "Character count of app_store_title (Apple enforces a 30-character maximum)." },
+          { "name": "bundle_id", "type": "string", "description": "Official iOS reverse-DNS bundle identifier." },
+          { "name": "developer", "type": "string", "description": "Seller or publisher name listed on the US App Store." },
+          { "name": "primary_genre", "type": "string", "description": "Official Apple App Store primary category name." },
+          { "name": "editorial_category", "type": "string", "description": "Design-study category grouping used in awesome-appstore-screenshots." },
+          { "name": "app_store_url", "type": "string", "description": "Canonical US Apple App Store product page URL." },
+          { "name": "price_usd", "type": "number", "description": "Upfront US App Store purchase price in USD (0 for free/freemium apps)." },
+          { "name": "average_user_rating", "type": "number", "description": "Average US App Store star rating (0.0 to 5.0) at snapshot date." },
+          { "name": "user_rating_count", "type": "integer", "description": "Total number of US App Store user ratings at snapshot date." },
+          { "name": "content_advisory_rating", "type": "string", "description": "Apple age rating (e.g., 4+, 12+, 17+)." },
+          { "name": "release_date", "type": "date", "description": "Original App Store launch date (YYYY-MM-DD)." },
+          { "name": "current_version", "type": "string", "description": "Live iOS app version string at snapshot date." },
+          { "name": "current_version_date", "type": "date", "description": "Release date of the live iOS app version (YYYY-MM-DD)." },
+          { "name": "screenshot_count", "type": "integer", "description": "Total number of iPhone screenshots published in the archived US listing." },
+          { "name": "png_count", "type": "integer", "description": "Number of iPhone screenshots originally uploaded as PNG files." },
+          { "name": "jpg_count", "type": "integer", "description": "Number of iPhone screenshots originally uploaded as JPEG/JPG files." },
+          { "name": "png_share_pct", "type": "number", "description": "Percentage of the listing's screenshots uploaded as PNG (0.0 to 100.0)." },
+          { "name": "format_consistency", "type": "string", "description": "Whether the listing uses png_only, jpg_only, or mixed upload formats." },
+          { "name": "has_69_hint", "type": "boolean", "description": "True if any uploader source filename references 6.9-inch or 1320px." },
+          { "name": "has_67_hint", "type": "boolean", "description": "True if any uploader source filename references 6.7-inch or 1290px." },
+          { "name": "has_65_hint", "type": "boolean", "description": "True if any uploader source filename references 6.5-inch or 1284px." },
+          { "name": "has_63_hint", "type": "boolean", "description": "True if any uploader source filename references 6.3-inch, 1206px, or 1179px." },
+          { "name": "snapshot_date", "type": "date", "description": "Date the metadata snapshot was compiled (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "screenshots.csv",
+      "description": "Slot-level table (192 rows) recording every archived iPhone screenshot slot across the 26 US App Store listings, including original uploaded filename, file extension, display-size naming hint, and Apple CDN URL.",
+      "schema": {
+        "fields": [
+          { "name": "app_slug", "type": "string", "description": "Short lowercase app identifier matching apps.csv." },
+          { "name": "app_id", "type": "integer", "description": "Official numeric Apple App Store track ID." },
+          { "name": "app_name", "type": "string", "description": "Short common brand name of the iOS app." },
+          { "name": "primary_genre", "type": "string", "description": "Official Apple App Store primary category name." },
+          { "name": "slot_index", "type": "integer", "description": "1-based display order of the screenshot on the App Store product page." },
+          { "name": "source_filename", "type": "string", "description": "Original filename uploaded to App Store Connect, extracted before Apple's CDN delivery suffix." },
+          { "name": "source_extension", "type": "string", "description": "Normalized original file extension (png or jpg)." },
+          { "name": "display_size_hint", "type": "string", "description": "Display size convention detected strictly in source_filename (6.9-inch, 6.7-inch, 6.5-inch, 6.3-inch, or none)." },
+          { "name": "has_no_alpha_tag", "type": "boolean", "description": "True if the uploader filename explicitly contains a no_alpha/no-alpha marker." },
+          { "name": "apple_cdn_url", "type": "string", "description": "Public Apple mzstatic CDN URL observed in the US App Store snapshot." },
+          { "name": "snapshot_date", "type": "date", "description": "Date the snapshot was compiled (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "summary.json",
+      "description": "Precomputed dataset summary JSON containing exact counts, averages, medians, format splits, and display-size hint totals."
+    }
+  ]
+}

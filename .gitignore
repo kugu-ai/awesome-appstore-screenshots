@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+.env
+kaggle.json

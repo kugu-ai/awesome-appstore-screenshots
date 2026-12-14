@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Apple App Store Top Apps — Screenshot Specs & ASO Metadata (2026)",
+  "version": "1.0.0",
+  "snapshot_date": "2026-12-14",
+  "storefront": "US",
+  "apps_analyzed": 26,
+  "total_screenshots": 192,
+  "screenshots_per_app": {
+    "mean": 7.38,
+    "median": 8,
+    "min": 5,
+    "max": 8,
+    "distribution": {
+      "5": 2,
+      "6": 4,
+      "7": 2,
+      "8": 18
+    }
+  },
+  "upload_format": {
+    "png_assets": 98,
+    "jpg_assets": 94,
+    "png_share_pct": 51,
+    "jpg_share_pct": 49,
+    "app_level_consistency": {
+      "png_only": 10,
+      "jpg_only": 11,
+      "mixed": 5
+    }
+  },
+  "filename_display_hints_apps": {
+    "6.9-inch": 3,
+    "6.7-inch": 3,
+    "6.5-inch": 5,
+    "6.3-inch": 1,
+    "neutral_only": 14
+  },
+  "average_title_char_length": 23.9,
+  "source_study_url": "https://kugu.ai/studies/screenshot-count-analysis/",
+  "repository_url": "https://github.com/kugu-ai/awesome-appstore-screenshots"
+}
