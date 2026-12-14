@@ -4,7 +4,7 @@
   <img src="assets/kaggle-banner-1900x400.png" alt="Awesome App Store Screenshots & 2026 Dataset Banner" width="100%" />
 </p>
 
-[![Apps](https://img.shields.io/badge/Apps_Showcased-29-0ea5e9)](#26-major-us-ios-app-redesign-studies) [![Screenshots](https://img.shields.io/badge/Screens_Included-111-10b981)](#26-major-us-ios-app-redesign-studies) [![Dataset](https://img.shields.io/badge/Dataset-26_Apps_%7C_192_Assets-6366f1)](#2026-us-app-store-screenshot-dataset-kaggle-ready) [![Metadata License](https://img.shields.io/badge/Data_License-CC0_1.0-lightgrey)](LICENSE) [![Code License](https://img.shields.io/badge/Code_License-MIT-lightgrey)](LICENSE)
+[![Apps](https://img.shields.io/badge/Apps_Showcased-29-0ea5e9)](#26-major-us-ios-app-redesign-studies) [![Screenshots](https://img.shields.io/badge/Screens_Included-111-10b981)](#26-major-us-ios-app-redesign-studies) [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Live_Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026) [![Dataset](https://img.shields.io/badge/Dataset-26_Apps_%7C_192_Assets-6366f1)](#2026-us-app-store-screenshot-dataset-kaggle-ready) [![Metadata License](https://img.shields.io/badge/Data_License-CC0_1.0-lightgrey)](LICENSE) [![Code License](https://img.shields.io/badge/Code_License-MIT-lightgrey)](LICENSE)
 
 > A curated visual gallery of **29 iOS App Store screenshot campaigns (111 screens)** paired with an open, reproducible **26-app US App Store screenshot specs & ASO metadata dataset (192 assets)**, starter Kaggle EDA notebook, and 2026 Apple submission guidelines.
 
@@ -50,6 +50,7 @@ The [`data/`](data/) directory contains a clean, **CC0 1.0 factual metadata data
 | Average App Store title length | **23.9 / 30 characters** | Official US App Store titles via `itunes.apple.com/lookup` |
 
 ### Dataset Files & Reproducibility
+- **Kaggle Dataset (Live):** [kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026](https://www.kaggle.com/datasets/musakurel/apple-app-store-screenshots-specs-2026)
 - [`data/apps.csv`](data/apps.csv) — App-level table (26 rows × 27 columns: official genre, rating, rating count, release dates, title length, screenshot count, PNG/JPEG counts, format consistency, display-size filename flags)
 - [`data/screenshots.csv`](data/screenshots.csv) — Slot-level table (192 rows × 11 columns: slot 1–8 order, uploader source filename, extension, display-size hint, `no_alpha` flag, Apple CDN URL)
 - [`data/summary.json`](data/summary.json) — Precomputed aggregate statistics

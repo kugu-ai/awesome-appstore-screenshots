@@ -14,7 +14,7 @@ on:
       message:
         description: 'Version release note'
         required: false
-        default: 'Update 26-app Apple App Store screenshot specs dataset'
+        default: 'Update Apple App Store screenshot specs dataset'
         type: string
 
 jobs:
@@ -32,31 +32,24 @@ jobs:
       - name: Rebuild dataset from official iTunes Lookup API
         run: node scripts/build_dataset.mjs
 
-      - name: Set up Python
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install Kaggle CLI
-        run: pip install --upgrade kaggle
-
-      - name: Configure Kaggle credentials
-        env:
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
-        run: |
-          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
-            echo "Error: Set KAGGLE_USERNAME and KAGGLE_KEY in repository secrets first."
-            exit 1
-          fi
-          mkdir -p ~/.kaggle
-          printf '{"username":"%s","key":"%s"}\n' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json
-          chmod 600 ~/.kaggle/kaggle.json
+        run: pip install --upgrade kaggle six
 
       - name: Publish to Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then
+            echo "Error: Set KAGGLE_API_TOKEN in repository secrets first."
+            exit 1
+          fi
           if [ "${{ inputs.mode }}" = "create" ]; then
-            kaggle datasets create -p ./data --dir-mode zip
+            kaggle datasets create -p ./data --public --ignore-patterns DATA_CARD.md
           else
-            kaggle datasets version -p ./data -m "${{ inputs.message }}" --dir-mode zip
+            kaggle datasets version -p ./data -m "${{ inputs.message }}" --ignore-patterns DATA_CARD.md
           fi

@@ -1,0 +1,17 @@
+{
+  "id": "musakurel/2026-apple-app-store-screenshots-eda",
+  "title": "2026 Apple App Store Screenshots EDA",
+  "code_file": "app_store_screenshots_eda.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "musakurel/apple-app-store-screenshots-specs-2026"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
